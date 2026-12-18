@@ -4,21 +4,24 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="color-scheme" content="dark" />
-  <title>Store Coach</title>
-  <meta name="description" content="Every morning: which stores need attention and why, and one thing each salesperson can do better today." />
+  <title>Manyavar · Store Coach AI</title>
+  <meta name="description" content="Retail coaching & predictive intelligence built for Manyavar (Vedant Fashions Limited)." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
   <link rel="stylesheet" href="css/theme-dark.css" />
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23E0621A'/%3E%3Ctext x='16' y='22' font-family='Georgia' font-size='16' font-weight='700' fill='white' text-anchor='middle'%3ESC%3C/text%3E%3C/svg%3E" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23991b1b'/%3E%3Cstop offset='1' stop-color='%23d97706'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='32' height='32' rx='8' fill='url(%23g)'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='17' font-weight='700' fill='%23fef3c7' text-anchor='middle'%3EM%3C/text%3E%3C/svg%3E" />
 </head>
 <body>
   <div class="app">
     <aside class="sidebar" id="sidebar">
       <div class="brand">
-        <span class="mark" aria-hidden="true">SC</span>
-        <div class="brand-name">Store Coach</div>
+        <span class="mark manyavar-crest" aria-hidden="true">M</span>
+        <div>
+          <div class="brand-eyebrow">MANYAVAR</div>
+          <div class="brand-name">Store Coach AI</div>
+        </div>
       </div>
       <div class="profile">
         <span class="avatar" id="am-avatar">SC</span>
@@ -29,6 +32,7 @@
         </div>
       </div>
       <nav class="nav" id="nav"></nav>
+      <div class="sidebar-ai-wrap" id="sidebar-ai-wrap"></div>
       <div class="runbox" id="runbox"></div>
     </aside>
 
@@ -37,11 +41,11 @@
     <div class="main">
       <header class="topbar">
         <button class="menu" id="menu" aria-label="Open menu"><svg class="ico" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16"/><path d="M4 12h16"/><path d="M4 17h16"/></svg></button>
-        <span class="top-title" id="top-title">Store Coach</span>
-        <button class="ai-top" id="ai-top" aria-label="Run AI Analysis" title="Run AI Analysis"><svg class="ico" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3.5 11.6 8.4 16.5 10 11.6 11.6 10 16.5 8.4 11.6 3.5 10 8.4 8.4z"/><path d="M18 14l.8 2.2L21 17l-2.2.8L18 20l-.8-2.2L15 17l2.2-.8z"/><path d="M18 3.5l.5 1.5 1.5.5-1.5.5-.5 1.5-.5-1.5L16 5.5l1.5-.5z"/></svg><span>AI</span></button>
+        <span class="top-title" id="top-title">Manyavar · Store Coach</span>
+        <button class="ai-top" id="ai-top" aria-label="Store Coach AI" title="Ask Store Coach AI"><svg class="ico" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3.5 11.6 8.4 16.5 10 11.6 11.6 10 16.5 8.4 11.6 3.5 10 8.4 8.4z"/><path d="M18 14l.8 2.2L21 17l-2.2.8L18 20l-.8-2.2L15 17l2.2-.8z"/><path d="M18 3.5l.5 1.5 1.5.5-1.5.5-.5 1.5-.5-1.5L16 5.5l1.5-.5z"/></svg><span>AI</span></button>
       </header>
       <main id="view" tabindex="-1"><p class="loading">Loading today's run…</p></main>
-      <footer class="foot">Vibe Syndicate · Vibe Coders Hackathon, Kolkata · Hackathon prototype on the synthetic Manyavar data pack (1 Nov 2024 – 31 Oct 2026). Not an official Manyavar product.</footer>
+      <footer class="foot"><span><b>Manyavar</b> · Store Coach AI (Built for Vedant Fashions)</span><span>20 Stores · 6 Cities · Synthetic Data Pack (to 31 Oct 2026) · Hackathon Prototype</span></footer>
     </div>
 
     <nav class="bottomnav" id="bottomnav" aria-label="Sections"></nav>

@@ -34,9 +34,10 @@ export function create(fields, by) {
   if (dup) return { error: `An open follow-up already exists for this issue at ${dup.store_id} (${dup.id}, ${dup.status}).`, dup };
   const list = load();
   const n = list.reduce((m, t) => Math.max(m, Number(t.id.slice(3)) || 0), 0) + 1;
+  const cleanTitle = String(fields.title || "").replace(new RegExp(`^${fields.store_id}:\\s*`, "i"), "");
   const t = {
     id: "FU-" + String(n).padStart(3, "0"),
-    store_id: fields.store_id, title: fields.title, category: fields.category, problem: fields.problem,
+    store_id: fields.store_id, title: cleanTitle, category: fields.category, problem: fields.problem,
     action: fields.action, deadline: fields.deadline, priority: fields.priority, assignee: `Store Manager, ${fields.store_id}`,
     issue_key: fields.issue_key || null, metric: fields.metric || null,
     status: "Pending", created_at: nowStamp(), created_by: by, completed_at: null,
